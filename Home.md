@@ -1,7 +1,6 @@
 Welcome to the LabAssignment3Team 2-2 wiki!
 
-# Objective: To create a single page application using bootstrap framework 1)Which gives weather for a specific city 2) Also gives hourly data of weather for the next 8 hours.
-
+# Objective: To create a single page application which gives the details of products
 ## **Submitted By**
 ## 1. Vamsi Draksharam : Class ID -9
 ## 1. Goutham Gandreddi : Class ID -11
